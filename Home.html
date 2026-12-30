@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sambut [Nama]'s Birthday!</title>
+    <title>It's Along's Birthday!</title>
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Fail CSS -->
+    <!-- Fail CSS (Pastikan ejaan & huruf besar/kecil sama tepat dengan nama fail dalam repo) -->
     <link rel="stylesheet" href="Home.css">
 </head>
 <body>
@@ -43,9 +43,7 @@
 
     <!-- DEKORASI 2: DAUN WATERCOLOR BUCU BAWAH KIRI & KANAN -->
     <svg class="leaf-corner leaf-bottom-left" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
-        <!-- Tangkai Utama -->
         <path d="M-10,230 Q60,150 135,75" stroke="#538d8a" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <!-- Helai Daun -->
         <path d="M25,190 Q10,155 35,130 Q50,160 25,190 Z" fill="#7ab3b0" opacity="0.85"/>
         <path d="M35,180 Q75,185 95,165 Q65,150 35,180 Z" fill="#5e9c99" opacity="0.9"/>
         <path d="M58,155 Q42,115 68,90 Q85,120 58,155 Z" fill="#6aa6a3" opacity="0.85"/>
@@ -53,15 +51,12 @@
         <path d="M92,120 Q80,82 104,60 Q118,88 92,120 Z" fill="#538d8a" opacity="0.8"/>
         <path d="M102,110 Q140,112 160,92 Q130,80 102,110 Z" fill="#7ab3b0" opacity="0.85"/>
         <path d="M135,75 Q130,45 155,35 Q155,62 135,75 Z" fill="#6aa6a3" opacity="0.9"/>
-        <!-- Daun Kedua Lebih Kecil -->
         <path d="M-15,215 Q20,195 45,185" stroke="#88bfbc" stroke-width="2" fill="none"/>
         <path d="M15,205 Q45,215 65,200 Q40,188 15,205 Z" fill="#9ccbc8" opacity="0.75"/>
     </svg>
 
     <svg class="leaf-corner leaf-bottom-right" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
-        <!-- Tangkai Utama -->
         <path d="M230,230 Q160,150 85,75" stroke="#538d8a" stroke-width="3" fill="none" stroke-linecap="round"/>
-        <!-- Helai Daun -->
         <path d="M195,190 Q210,155 185,130 Q170,160 195,190 Z" fill="#7ab3b0" opacity="0.85"/>
         <path d="M185,180 Q145,185 125,165 Q155,150 185,180 Z" fill="#5e9c99" opacity="0.9"/>
         <path d="M162,155 Q178,115 152,90 Q135,120 162,155 Z" fill="#6aa6a3" opacity="0.85"/>
@@ -69,7 +64,6 @@
         <path d="M128,120 Q140,82 116,60 Q102,88 128,120 Z" fill="#538d8a" opacity="0.8"/>
         <path d="M118,110 Q80,112 60,92 Q90,80 118,110 Z" fill="#7ab3b0" opacity="0.85"/>
         <path d="M85,75 Q90,45 65,35 Q65,62 85,75 Z" fill="#6aa6a3" opacity="0.9"/>
-        <!-- Daun Kedua Lebih Kecil -->
         <path d="M235,215 Q200,195 175,185" stroke="#88bfbc" stroke-width="2" fill="none"/>
         <path d="M205,205 Q175,215 155,200 Q180,188 205,205 Z" fill="#9ccbc8" opacity="0.75"/>
     </svg>
@@ -77,31 +71,28 @@
     <!-- HEADER & NAVIGASI -->
     <header class="top-header">
         <h1>It's <span>Along</span>'s Birthday!</h1>
-        
     </header>
 
-    <!-- PAGE 1: HOME UTAMA (TANPA GAMBAR ORANG, BELON LEBIH BANYAK) -->
+    <!-- PAGE 1: HOME UTAMA -->
     <section id="home" class="page-section active">
         <div class="home-grid">
             <div class="home-text">
                 <h2>SELAMAT HARI<br>LAHIR ALONG SHILA!</h2>
                 <p>Hope you like it!</p>
-                <a href="passcode.html" class="btn-teal" style="text-decoration: none;">Mulakan Di Sini</a>
+                <!-- Dibaiki: panggil seksyen #passcode terus, bukan fail passcode.html -->
+                <button type="button" class="btn-teal" onclick="showPage('passcode')">Mulakan Di Sini</button>
             </div>
             
             <!-- GUGUSAN BELON BANYAK -->
             <div class="home-visual">
                 <div class="watercolor-splash"></div>
                 
-                <!-- Belon 1: Emas Besar Kiri Atas -->
                 <div class="balloon b-gold-1">
                     <div class="balloon-string"></div>
                 </div>
-                <!-- Belon 2: Hijau Kebiruan Gelap Kiri Bawah -->
                 <div class="balloon b-teal-1">
                     <div class="balloon-string"></div>
                 </div>
-                <!-- Belon 3: Lutsinar Glitter Kanan Atas -->
                 <div class="balloon b-confetti">
                     <span class="glitter g1"></span>
                     <span class="glitter g2"></span>
@@ -110,15 +101,12 @@
                     <span class="glitter g5"></span>
                     <div class="balloon-string"></div>
                 </div>
-                <!-- Belon 4: Emas Kanan Bawah -->
                 <div class="balloon b-gold-2">
                     <div class="balloon-string"></div>
                 </div>
-                <!-- Belon 5: Hijau Muda Tengah Atas -->
                 <div class="balloon b-teal-2">
                     <div class="balloon-string"></div>
                 </div>
-                <!-- Belon 6: Emas Kecil Tengah Bawah -->
                 <div class="balloon b-gold-3">
                     <div class="balloon-string"></div>
                 </div>
@@ -133,8 +121,8 @@
             <h3>Masukkan Kata Laluan</h3>
             <input type="password" id="passInput" class="passcode-input" placeholder="****" maxlength="6">
             <br>
-            <button class="btn-teal" onclick="checkPasscode()">MASUK</button>
-            <p class="passcode-hint" id="passMsg">Rahsia... Hanya Anda & [Nama] Sahaja. (Hint: 1234)</p>
+            <button type="button" class="btn-teal" onclick="checkPasscode()">MASUK</button>
+            <p class="passcode-hint" id="passMsg">Rahsia... Hanya Anda & Along Sahaja. (Hint: 1234)</p>
         </div>
     </section>
 
@@ -142,14 +130,14 @@
     <section id="gambar" class="page-section">
         <h2 class="handwriting-title">Galeri Kenangan</h2>
         <div class="gallery-grid">
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300" alt=""><span>Kenangan 1</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=300" alt=""><span>Kenangan 2</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?w=300" alt=""><span>Kenangan 3</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=300" alt=""><span>Kenangan 4</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=300" alt=""><span>Kenangan 5</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=300" alt=""><span>Kenangan 6</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=300" alt=""><span>Kenangan 7</span></div>
-            <div class="photo-card"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=300" alt=""><span>Kenangan 8</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300" alt="Kenangan 1"><span>Kenangan 1</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=300" alt="Kenangan 2"><span>Kenangan 2</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?w=300" alt="Kenangan 3"><span>Kenangan 3</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=300" alt="Kenangan 4"><span>Kenangan 4</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=300" alt="Kenangan 5"><span>Kenangan 5</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=300" alt="Kenangan 6"><span>Kenangan 6</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=300" alt="Kenangan 7"><span>Kenangan 7</span></div>
+            <div class="photo-card"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=300" alt="Kenangan 8"><span>Kenangan 8</span></div>
         </div>
     </section>
 
@@ -162,15 +150,15 @@
                     <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=600" alt="Main Video">
                 </div>
                 <div class="video-thumbs-row">
-                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=200"><p>Kek</p></div>
-                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=200"><p>Surprise</p></div>
-                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=200"><p>Ucapan</p></div>
-                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=200"><p>Momen</p></div>
+                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=200" alt="Kek"><p>Kek</p></div>
+                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=200" alt="Surprise"><p>Surprise</p></div>
+                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=200" alt="Ucapan"><p>Ucapan</p></div>
+                    <div class="v-thumb"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=200" alt="Momen"><p>Momen</p></div>
                 </div>
             </div>
             <div class="side-videos">
-                <div class="photo-card"><img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=300"><span>Potong Kek</span></div>
-                <div class="photo-card"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=300"><span>Momen Terindah</span></div>
+                <div class="photo-card"><img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=300" alt="Potong Kek"><span>Potong Kek</span></div>
+                <div class="photo-card"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=300" alt="Momen Terindah"><span>Momen Terindah</span></div>
             </div>
         </div>
     </section>
@@ -185,7 +173,7 @@
                 <p class="playlist-subtitle">Special Playlist</p>
                 <div class="player-controls">
                     <i class="fas fa-backward"></i>
-                    <button class="play-btn" onclick="togglePlay(this)"><i class="fas fa-play"></i></button>
+                    <button type="button" class="play-btn" onclick="togglePlay(this)"><i class="fas fa-play"></i></button>
                     <i class="fas fa-forward"></i>
                 </div>
             </div>
@@ -204,11 +192,11 @@
         <h2 class="handwriting-title">Surat Ikhlas</h2>
         <div class="letter-paper">
             <p>
-                Assalamualaikum <strong>[Nama]</strong> sayang...<br><br>
+                Assalamualaikum <strong>Along Shila</strong> sayang...<br><br>
                 Selamat hari lahir! Moga sentiasa diberkati, dipanjangkan umur, dimurahkan rezeki dan diberikan kesihatan yang baik.<br><br>
                 Terima kasih kerana sentiasa ceria dan menceriakan hari-hari kami. Semoga segala impianmu tahun ini tercapai.<br><br>
                 Sayang,<br>
-                <strong>[Nama Pengirim]</strong>
+                <strong>Linda</strong>
             </p>
         </div>
     </section>
@@ -232,7 +220,7 @@
 <script>
     let isUnlocked = false;
 
-    function showPage(pageId, btnElement) {
+    function showPage(pageId, btnElement = null) {
         if (!isUnlocked && pageId !== 'home' && pageId !== 'passcode') {
             alert('Sila masukkan kata laluan di halaman Passcode dahulu!');
             goToPasscode();
@@ -242,23 +230,25 @@
         document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
         document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
 
-        document.getElementById(pageId).classList.add('active');
+        const target = document.getElementById(pageId);
+        if (target) target.classList.add('active');
         if (btnElement) btnElement.classList.add('active');
     }
 
     function goToPasscode() {
-        const passBtn = document.querySelectorAll('.nav-item')[1];
-        showPage('passcode', passBtn);
+        const navItems = document.querySelectorAll('.nav-item');
+        showPage('passcode', navItems[1] || null);
     }
 
     function checkPasscode() {
-        const input = document.getElementById('passInput').value;
+        const input = document.getElementById('passInput').value.trim();
         if (input === '1234') {
             isUnlocked = true;
-            const gambarBtn = document.querySelectorAll('.nav-item')[2];
-            showPage('gambar', gambarBtn);
+            const navItems = document.querySelectorAll('.nav-item');
+            showPage('gambar', navItems[2] || null);
         } else {
-            document.getElementById('passMsg').innerHTML = '<span style="color:#d9534f;">Kata laluan salah! Cuba lagi (1234).</span>';
+            document.getElementById('passMsg').innerHTML =
+                '<span style="color:#d9534f;">Kata laluan salah! Cuba lagi (1234).</span>';
         }
     }
 
