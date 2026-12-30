@@ -122,7 +122,7 @@
             <input type="password" id="passInput" class="passcode-input" placeholder="****" maxlength="6">
             <br>
             <button type="button" class="btn-teal" onclick="checkPasscode()">MASUK</button>
-            <p class="passcode-hint" id="passMsg">Rahsia... Hanya Anda & Along Sahaja. (Hint: 1234)</p>
+            <p class="passcode-hint" id="passMsg">Rahsia... It's your bithday.</p>
         </div>
     </section>
 
@@ -242,7 +242,7 @@
 
     function checkPasscode() {
         const input = document.getElementById('passInput').value.trim();
-        if (input === '1234') {
+        if (input === '3012') {
             isUnlocked = true;
             const navItems = document.querySelectorAll('.nav-item');
             showPage('gambar', navItems[2] || null);
