@@ -1,0 +1,656 @@
+:root {
+    --teal-dark: #1d5c63;
+    --teal-mid: #2b7a82;
+    --teal-light: #e0f2f1;
+    --bg-tint: #f2f9f9;
+    --gold: #d4af37;
+    --gold-soft: #f3e5ab;
+    --text-dark: #1a2e35;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #d8ecec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--text-dark);
+}
+
+/* Bekas Utama Website */
+.app-container {
+    width: 100%;
+    max-width: 960px;
+    min-height: 620px;
+    background: linear-gradient(135deg, #ffffff 0%, var(--bg-tint) 60%, #d9efef 100%);
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(29, 92, 99, 0.15);
+    padding: 30px 45px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid #ffffff;
+}
+
+/* Dekorasi Latar Belakang Watercolor */
+.bg-blob-1 {
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(43, 122, 130, 0.18) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.bg-blob-2 {
+    position: absolute;
+    bottom: -80px;
+    left: -60px;
+    width: 340px;
+    height: 340px;
+    background: radial-gradient(circle, rgba(43, 122, 130, 0.18) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ================= DEKORASI CONFETTI & DAUN BUCU ================= */
+.confetti-corner {
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.confetti-top-left {
+    top: 0;
+    left: 0;
+}
+
+.confetti-top-right {
+    top: 0;
+    right: 0;
+}
+
+.leaf-corner {
+    position: absolute;
+    width: 210px;
+    height: 210px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.leaf-bottom-left {
+    bottom: -10px;
+    left: -10px;
+}
+
+.leaf-bottom-right {
+    bottom: -10px;
+    right: -10px;
+}
+
+/* ================= HEADER & NAVIGASI ================= */
+.top-header {
+    text-align: center;
+    z-index: 3;
+}
+
+.top-header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.top-header h1 span {
+    color: var(--teal-mid);
+}
+
+.navbar {
+    background-color: var(--teal-dark);
+    border-radius: 50px;
+    padding: 10px 25px;
+    display: inline-flex;
+    gap: 22px;
+    box-shadow: 0 8px 20px rgba(29, 92, 99, 0.25);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.75);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    transition: all 0.3s ease;
+    padding: 4px 8px;
+}
+
+.nav-item i {
+    font-size: 1.1rem;
+}
+
+.nav-item:hover, .nav-item.active {
+    color: var(--gold-soft);
+    transform: translateY(-2px);
+}
+
+.nav-item.active {
+    font-weight: 600;
+}
+
+/* Bahagian Kandungan Halaman */
+.page-section {
+    display: none;
+    flex: 1;
+    z-index: 3;
+    padding: 25px 0 15px;
+    animation: fadeIn 0.4s ease;
+}
+
+.page-section.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.handwriting-title {
+    font-family: 'Caveat', cursive;
+    font-size: 2.6rem;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.btn-teal {
+    background-color: var(--teal-dark);
+    color: #ffffff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(29, 92, 99, 0.25);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-teal:hover {
+    background-color: var(--teal-mid);
+    transform: translateY(-2px);
+}
+
+/* ================= PAGE 1: HOME & GUGUSAN BELON ================= */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+}
+
+.home-text {
+    text-align: center;
+    padding: 10px;
+}
+
+.home-text h2 {
+    font-family: 'Kalam', cursive;
+    font-style: italic;
+    font-size: 2.8rem;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.home-text p {
+    font-size: 1rem;
+    color: #4a656d;
+    margin-bottom: 28px;
+}
+
+.home-visual {
+    position: relative;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.watercolor-splash {
+    position: absolute;
+    width: 310px;
+    height: 310px;
+    background: radial-gradient(circle, rgba(128, 222, 234, 0.35) 0%, rgba(43, 122, 130, 0.1) 55%, transparent 75%);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Reka Bentuk Belon Realistik + Animasi Terapung */
+.balloon {
+    position: absolute;
+    border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+    box-shadow: inset -8px -10px 18px rgba(0, 0, 0, 0.18), 0 12px 22px rgba(29, 92, 99, 0.15);
+    animation: floatBalloon 4s ease-in-out infinite;
+}
+
+/* Simpul Bawah Belon */
+.balloon::before {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid rgba(0, 0, 0, 0.25);
+}
+
+/* Tali Belon */
+.balloon-string {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 1.5px;
+    height: 75px;
+    background: linear-gradient(to bottom, rgba(29, 92, 99, 0.5), transparent);
+    transform: translateX(-50%);
+}
+
+@keyframes floatBalloon {
+    0%, 100% { transform: translateY(0px) rotate(-2deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+/* Belon 1: Emas Besar Kiri Atas */
+.b-gold-1 {
+    width: 105px;
+    height: 125px;
+    background: radial-gradient(circle at 30% 25%, #fff8cc, #d4af37 55%, #8c6d11);
+    top: 10px;
+    left: 45px;
+    z-index: 3;
+    animation-delay: 0s;
+}
+
+/* Belon 2: Hijau Kebiruan Gelap Kiri Bawah */
+.b-teal-1 {
+    width: 110px;
+    height: 130px;
+    background: radial-gradient(circle at 30% 25%, #80deea, #1d5c63 60%, #0e363b);
+    bottom: 35px;
+    left: 25px;
+    z-index: 4;
+    animation-delay: 0.7s;
+}
+
+/* Belon 3: Lutsinar Glitter Kanan Atas */
+.b-confetti {
+    width: 100px;
+    height: 118px;
+    background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.85), rgba(178, 235, 242, 0.45) 65%, rgba(43, 122, 130, 0.35));
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    top: 25px;
+    right: 45px;
+    z-index: 2;
+    animation-delay: 1.2s;
+}
+
+.glitter {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #d4af37;
+}
+.g1 { top: 30%; left: 30%; }
+.g2 { top: 55%; left: 60%; background: #1d5c63; }
+.g3 { top: 70%; left: 35%; }
+.g4 { top: 40%; left: 70%; }
+.g5 { top: 65%; left: 50%; background: #2b7a82; }
+
+/* Belon 4: Emas Kanan Bawah */
+.b-gold-2 {
+    width: 105px;
+    height: 122px;
+    background: radial-gradient(circle at 30% 25%, #fff8cc, #c9a227 55%, #82640d);
+    bottom: 30px;
+    right: 30px;
+    z-index: 4;
+    animation-delay: 1.8s;
+}
+
+/* Belon 5: Hijau Kebiruan Sederhana Tengah Atas */
+.b-teal-2 {
+    width: 85px;
+    height: 102px;
+    background: radial-gradient(circle at 30% 25%, #b2ebf2, #2b7a82 60%, #17494f);
+    top: 0px;
+    left: 145px;
+    z-index: 2;
+    animation-delay: 0.4s;
+}
+
+/* Belon 6: Emas Kecil Tengah Bawah */
+.b-gold-3 {
+    width: 82px;
+    height: 98px;
+    background: radial-gradient(circle at 30% 25%, #fff5b8, #d4af37 60%, #997914);
+    bottom: 65px;
+    left: 135px;
+    z-index: 3;
+    animation-delay: 1.5s;
+}
+
+/* ================= PAGE 2: PASSCODE ================= */
+.passcode-box {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(8px);
+    padding: 35px 30px;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(29, 92, 99, 0.08);
+}
+
+.lock-icon {
+    font-size: 2.8rem;
+    color: var(--teal-dark);
+    margin-bottom: 15px;
+}
+
+.passcode-box h3 {
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+}
+
+.passcode-input {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: 2px solid #cbe3e5;
+    text-align: center;
+    font-size: 1.2rem;
+    letter-spacing: 6px;
+    margin-bottom: 18px;
+    outline: none;
+    color: var(--teal-dark);
+    font-weight: 700;
+}
+
+.passcode-input:focus {
+    border-color: var(--teal-mid);
+}
+
+.passcode-hint {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #5c7a82;
+}
+
+/* ================= PAGE 3: GAMBAR ================= */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.photo-card {
+    background: #ffffff;
+    padding: 8px 8px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--gold-soft);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.photo-card:hover {
+    transform: translateY(-4px);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.photo-card span {
+    font-size: 0.78rem;
+    color: #4a656d;
+    font-weight: 500;
+}
+
+/* ================= PAGE 4: VIDEO ================= */
+.video-layout {
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.main-video-box {
+    background: #102a2e;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.main-video-box video, .main-video-box img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.video-thumbs-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.v-thumb {
+    text-align: center;
+    cursor: pointer;
+}
+
+.v-thumb img {
+    width: 100%;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #ffffff;
+}
+
+.v-thumb p {
+    font-size: 0.72rem;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+.side-videos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ================= PAGE 5: LAGU ================= */
+.music-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 25px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+}
+
+.player-card {
+    text-align: center;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(29, 92, 99, 0.08);
+}
+
+.playlist-subtitle {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.album-art {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--teal-dark);
+    margin-bottom: 12px;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 15px;
+    color: var(--teal-dark);
+}
+
+.play-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--teal-dark);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+}
+
+.playlist {
+    list-style: none;
+}
+
+.playlist li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid #e3f0f1;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.playlist li:hover, .playlist li.playing {
+    background-color: var(--teal-light);
+    font-weight: 600;
+    color: var(--teal-dark);
+}
+
+/* ================= PAGE 6: SURAT ================= */
+.letter-paper {
+    max-width: 650px;
+    margin: 0 auto;
+    background: #fffdf9;
+    padding: 35px 45px;
+    border-radius: 12px;
+    border: 1px solid #ebdcb9;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+    position: relative;
+}
+
+.letter-paper p {
+    font-family: 'Kalam', cursive;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: #2c3e44;
+}
+
+/* ================= PAGE 7: PENUTUP ================= */
+.closing-box {
+    text-align: center;
+}
+
+.closing-photo {
+    width: 240px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(29, 92, 99, 0.15);
+    margin-bottom: 18px;
+}
+
+.closing-box h3 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+}
+
+.closing-subtitle {
+    color: #4a656d;
+}
+
+.social-icons {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--teal-mid);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Responsif untuk Telefon */
+@media (max-width: 768px) {
+    .app-container { padding: 20px; }
+    .home-grid, .video-layout, .music-layout { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .navbar { gap: 10px; padding: 8px 15px; }
+    .leaf-corner { width: 140px; height: 140px; }
+}

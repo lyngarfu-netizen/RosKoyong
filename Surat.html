@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat dari Hati - Happy Birthday!</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Kalam:ital,wght@0,700;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fail CSS -->
+    <link rel="stylesheet" href="Surat.css">
+</head>
+<body>
+
+<div class="welcome-container">
+    <!-- Bekas Hujan Hati -->
+    <div id="heartContainer" class="heart-container" aria-hidden="true"></div>
+
+    <!-- Dekorasi Latar Belakang Soft -->
+    <div class="bg-blob-1"></div>
+    <div class="bg-blob-2"></div>
+
+    <!-- Serpihan Kertas (Confetti) Bucu Atas -->
+    <svg class="confetti-corner confetti-top-left" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="25" y="20" width="12" height="6" rx="2" fill="#2b7a82" transform="rotate(25 25 20)" opacity="0.7"/>
+        <rect x="55" y="15" width="10" height="5" rx="2" fill="#d4af37" transform="rotate(-35 55 15)" opacity="0.8"/>
+        <rect x="18" y="55" width="14" height="6" rx="2" fill="#80deea" transform="rotate(-15 18 55)" opacity="0.8"/>
+        <circle cx="80" cy="30" r="3" fill="#d4af37" opacity="0.8"/>
+        <circle cx="32" cy="85" r="3.5" fill="#2b7a82" opacity="0.6"/>
+    </svg>
+
+    <svg class="confetti-corner confetti-top-right" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="155" y="25" width="13" height="6" rx="2" fill="#d4af37" transform="rotate(-25 155 25)" opacity="0.8"/>
+        <rect x="125" y="18" width="10" height="5" rx="2" fill="#2b7a82" transform="rotate(35 125 18)" opacity="0.7"/>
+        <rect x="165" y="60" width="12" height="6" rx="2" fill="#1d5c63" transform="rotate(15 165 60)" opacity="0.6"/>
+        <circle cx="105" cy="32" r="3" fill="#2b7a82" opacity="0.7"/>
+        <circle cx="155" cy="95" r="3.5" fill="#d4af37" opacity="0.8"/>
+    </svg>
+
+    <!-- Daun Bucu Bawah Kiri & Kanan -->
+    <svg class="leaf-corner leaf-bottom-left" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+        <path d="M-10,230 Q60,150 135,75" stroke="#538d8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M25,190 Q10,155 35,130 Q50,160 25,190 Z" fill="#7ab3b0" opacity="0.85"/>
+        <path d="M35,180 Q75,185 95,165 Q65,150 35,180 Z" fill="#5e9c99" opacity="0.9"/>
+        <path d="M58,155 Q42,115 68,90 Q85,120 58,155 Z" fill="#6aa6a3" opacity="0.85"/>
+        <path d="M68,145 Q110,150 132,128 Q100,115 68,145 Z" fill="#88bfbc" opacity="0.85"/>
+        <path d="M92,120 Q80,82 104,60 Q118,88 92,120 Z" fill="#538d8a" opacity="0.8"/>
+    </svg>
+
+    <svg class="leaf-corner leaf-bottom-right" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+        <path d="M230,230 Q160,150 85,75" stroke="#538d8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M195,190 Q210,155 185,130 Q170,160 195,190 Z" fill="#7ab3b0" opacity="0.85"/>
+        <path d="M185,180 Q145,185 125,165 Q155,150 185,180 Z" fill="#5e9c99" opacity="0.9"/>
+        <path d="M162,155 Q178,115 152,90 Q135,120 162,155 Z" fill="#6aa6a3" opacity="0.85"/>
+        <path d="M152,145 Q110,150 88,128 Q120,115 152,145 Z" fill="#88bfbc" opacity="0.85"/>
+        <path d="M128,120 Q140,82 116,60 Q102,88 128,120 Z" fill="#538d8a" opacity="0.8"/>
+    </svg>
+
+    <!-- BAR NAVIGASI KAPSUL -->
+    <header class="top-header">
+        <nav class="navbar">
+            <a href="Welcome.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="Gambar.html" class="nav-item">
+                <i class="fas fa-image"></i>
+                <span>Gambar</span>
+            </a>
+            <a href="Lagu.html" class="nav-item">
+                <i class="fas fa-music"></i>
+                <span>Lagu</span>
+            </a>
+            <a href="Surat.html" class="nav-item active">
+                <i class="fas fa-envelope"></i>
+                <span>Surat</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- KANDUNGAN TENGAH: SURAT DARI HATI -->
+    <main class="content-center">
+        <section class="letter-section">
+            <h1 class="letter-title">Surat dari Hati</h1>
+
+            <div class="parchment-paper">
+                <div id="typing-box" class="typing-box"></div>
+                <div class="wax-seal" aria-hidden="true"></div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+    // TULIS LIRIK / LUAHAN HATI KAU KAT SINI.
+    // Guna simbol \n kalau nak buat barisan baru (enter)
+    const myText = "Happy birthday Koyong!🌹.\n\nSorry sebab selalu polah hal, selalu polah ktk marah.\nSelalu x dengar kata.Terima kasih sebab banyak tolong kmk, \ntahan kerenah kmk, jadi tempat rujuk bila ada benda yang\nkmk x tauk, dan selalu ada bila kmk perlukan seseorang.\n\nSemoga hari jadi kali tok bawa banyak benda best\nuntuk ktk. Semoga sentiasa sihat,\ndimurahkan rezeki(boleh belanja kmk gik hehe),\ndipermudahkan urusan, dan bahagia selalu. \n\nHappy birthday koyong, \n\nsayang along kmk!";
+
+    let overflowBox = document.getElementById("typing-box");
+    let index = 0;
+
+    function typeWriter() {
+        if (index < myText.length) {
+            const char = myText.charAt(index);
+            // Tukar \n kepada <br> supaya turun baris dalam HTML
+            overflowBox.innerHTML += char === "\n" ? "<br>" : char;
+            index++;
+
+            // Skrin automatik scroll ke bawah sendiri ikut tulisan baru
+            overflowBox.scrollTop = overflowBox.scrollHeight;
+
+            setTimeout(typeWriter, 50);
+        }
+    }
+
+    // Jalankan fungsi taip sebaik sahaja page selesai dipaparkan
+    window.addEventListener("DOMContentLoaded", typeWriter);
+
+    function createHeart() {
+        const heart = document.createElement('div');
+        // Guna simbol text '♥' supaya warna putih boleh masuk (emoji ❤️ tak boleh ubah warna)
+        heart.innerHTML = '♥';
+        heart.classList.add('heart');
+
+        // Kedudukan rawak kiri ke kanan
+        heart.style.left = Math.random() * 100 + '%';
+        // Kelajuan jatuh rawak
+        heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+        // Saiz hati rawak
+        heart.style.fontSize = Math.random() * 15 + 20 + 'px';
+
+        // Tetapkan warna putih untuk hujan hati
+        heart.style.color = '#ffffff';
+
+        document.getElementById('heartContainer').appendChild(heart);
+
+        // Padam elemen selepas jatuh untuk elak website jadi berat
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    // Munculkan hati baru setiap 0.3 saat
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>

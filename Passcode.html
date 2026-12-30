@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masukkan Kata Laluan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="passcode.css">
+</head>
+<body>
+
+    <div class="passcode-screen">
+        <!-- Ikon Mangga -->
+        <div class="lock-icon">
+            <i class="fas fa-lock"></i>
+        </div>
+
+        <!-- Tajuk -->
+        <h2>Masukkan Kata Laluan</h2>
+
+        <!-- Kotak Input Putih -->
+        <div class="input-box">
+            <input type="password" id="passInput" placeholder="[ __**__ ]" maxlength="6" onkeyup="if(event.key==='Enter') semakPasscode()">
+        </div>
+
+        <!-- Butang Masuk -->
+        <a href="Welcome.html" class="btn-masuk" style="text-decoration: none;">Open</a>
+
+        <!-- Teks Bawah -->
+        
+    </div>
+
+    <script>
+        function semakPasscode() {
+            const kod = document.getElementById('passInput').value;
+            
+            // Tukar '1234' kepada kata laluan pilihan anda
+            if (kod === '3012') {
+                // Tukar 'gambar.html' kepada nama fail halaman seterusnya
+                window.location.href = 'gambar.html';
+            } else {
+                const mesej = document.getElementById('mesej');
+                mesej.innerText = 'Kata laluan salah! Girl it is your birthday.';
+                mesej.style.color = '#b02a1e';
+                
+                const input = document.getElementById('passInput');
+                input.classList.add('gegar');
+                setTimeout(() => input.classList.remove('gegar'), 350);
+            }
+        }
+    </script>
+
+</body>
+</html>

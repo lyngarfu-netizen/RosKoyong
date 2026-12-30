@@ -1,0 +1,434 @@
+:root {
+    --teal-dark: #1d5c63;
+    --teal-mid: #2b7a82;
+    --bg-tint: #f2f9f9;
+    --gold-active: #f3d27a;
+    --text-dark: #1a2e35;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #d8ecec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Bekas Utama Website */
+.welcome-container {
+    width: 100%;
+    max-width: 960px;
+    min-height: 580px;
+    background: linear-gradient(135deg, #ffffff 0%, var(--bg-tint) 60%, #d9efef 100%);
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(29, 92, 99, 0.15);
+    padding: 35px 40px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ffffff;
+}
+
+/* Latar Belakang Soft */
+.bg-blob-1 {
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(43, 122, 130, 0.18) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.bg-blob-2 {
+    position: absolute;
+    bottom: -80px;
+    left: -60px;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(43, 122, 130, 0.18) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Dekorasi Bucu */
+.confetti-corner {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    pointer-events: none;
+    z-index: 1;
+}
+.confetti-top-left { top: 0; left: 0; }
+.confetti-top-right { top: 0; right: 0; }
+
+.leaf-corner {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    pointer-events: none;
+    z-index: 1;
+}
+.leaf-bottom-left { bottom: -10px; left: -10px; }
+.leaf-bottom-right { bottom: -10px; right: -10px; }
+
+/* ================= NAVBAR KAPSUL ================= */
+.top-header {
+    text-align: center;
+    z-index: 3;
+    animation: slideDown 0.6s ease;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.navbar {
+    background-color: var(--teal-dark);
+    border-radius: 50px;
+    padding: 12px 32px;
+    display: inline-flex;
+    gap: 28px;
+    box-shadow: 0 8px 22px rgba(29, 92, 99, 0.28);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.72);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.nav-item i {
+    font-size: 1.15rem;
+}
+
+.nav-item:hover, .nav-item.active {
+    color: var(--gold-active);
+    transform: translateY(-2px);
+}
+
+.nav-item.active {
+    font-weight: 600;
+}
+
+/* ================= KANDUNGAN LAGU KEGEMARAN ================= */
+.content-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    margin-top: 16px;
+}
+
+.music-section {
+    width: 100%;
+    max-width: 680px;
+    text-align: center;
+    animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.music-title {
+    font-family: 'Caveat', cursive;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--teal-dark);
+    margin-bottom: 28px;
+    letter-spacing: 0.5px;
+}
+
+.player-box {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+}
+
+/* Kad Piring Hitam */
+.vinyl-card {
+    position: relative;
+    width: 118px;
+    height: 118px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #2b7a82, #1d5c63);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    box-shadow: 0 10px 24px rgba(29, 92, 99, 0.2);
+}
+
+.vinyl-circle {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #3a8d96 0%,
+        #3a8d96 22%,
+        #181b1e 23%,
+        #282c30 35%,
+        #15181a 48%,
+        #2a2e33 62%,
+        #141719 100%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vinyl-label {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #d8ecec;
+}
+
+.vinyl-card.playing .vinyl-circle {
+    animation: spinDisc 4s linear infinite;
+}
+
+@keyframes spinDisc {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Jarum Piring Hitam */
+.tonearm {
+    position: absolute;
+    top: 16px;
+    right: 22px;
+    width: 26px;
+    height: 4px;
+    background-color: #d9e6e6;
+    border-radius: 4px;
+    transform: rotate(35deg);
+    transform-origin: right center;
+}
+
+.vinyl-note {
+    position: absolute;
+    bottom: 8px;
+    right: 10px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+}
+
+/* Bahagian Kanan Pemain */
+.player-controls-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+}
+
+.song-title {
+    font-size: 1.55rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    text-align: left;
+}
+
+/* Hiasan Waveform */
+.waveform {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    height: 30px;
+}
+
+.waveform span {
+    display: block;
+    width: 3px;
+    border-radius: 3px;
+    background-color: #6c8a8d;
+}
+
+.waveform span:nth-child(1) { height: 8px; }
+.waveform span:nth-child(2) { height: 14px; }
+.waveform span:nth-child(3) { height: 10px; }
+.waveform span:nth-child(4) { height: 20px; }
+.waveform span:nth-child(5) { height: 26px; }
+.waveform span:nth-child(6) { height: 16px; }
+.waveform span:nth-child(7) { height: 28px; }
+.waveform span:nth-child(8) { height: 22px; }
+.waveform span:nth-child(9) { height: 12px; }
+.waveform span:nth-child(10) { height: 24px; }
+.waveform span:nth-child(11) { height: 18px; }
+.waveform span:nth-child(12) { height: 11px; }
+.waveform span:nth-child(13) { height: 22px; }
+.waveform span:nth-child(14) { height: 15px; }
+.waveform span:nth-child(15) { height: 9px; }
+.waveform span:nth-child(16) { height: 17px; }
+.waveform span:nth-child(17) { height: 12px; }
+.waveform span:nth-child(18) { height: 8px; }
+.waveform span:nth-child(19) { height: 13px; }
+.waveform span:nth-child(20) { height: 7px; }
+
+.waveform.playing span {
+    background-color: var(--teal-dark);
+    animation: wavePulse 0.9s ease-in-out infinite alternate;
+}
+
+.waveform.playing span:nth-child(odd) {
+    animation-delay: 0.15s;
+}
+
+.waveform.playing span:nth-child(even) {
+    animation-delay: 0.35s;
+}
+
+@keyframes wavePulse {
+    from { transform: scaleY(0.55); }
+    to { transform: scaleY(1.15); }
+}
+
+/* Progress Bar */
+.progress-bar {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: #c9dbdc;
+    outline: none;
+    cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--teal-dark);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(29, 92, 99, 0.3);
+}
+
+.progress-bar::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border: none;
+    border-radius: 50%;
+    background: var(--teal-dark);
+    cursor: pointer;
+}
+
+/* Butang Kawalan */
+.transport-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    margin-top: 4px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: var(--teal-dark);
+    font-size: 1.35rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: var(--teal-mid);
+    transform: scale(1.1);
+}
+
+.play-pause-btn {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--teal-dark);
+    color: #ffffff;
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(29, 92, 99, 0.28);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.play-pause-btn:hover {
+    background-color: var(--teal-mid);
+    transform: scale(1.06);
+}
+
+/* Responsif untuk Telefon */
+@media (max-width: 768px) {
+    .welcome-container {
+        padding: 25px 20px;
+        min-height: auto;
+    }
+
+    .navbar {
+        gap: 14px;
+        padding: 10px 20px;
+    }
+
+    .leaf-corner {
+        width: 140px;
+        height: 140px;
+    }
+
+    .music-title {
+        font-size: 2.3rem;
+        margin-bottom: 20px;
+    }
+
+    .player-box {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .player-controls-area {
+        width: 100%;
+    }
+
+    .track-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .song-title {
+        text-align: center;
+        font-size: 1.35rem;
+    }
+}

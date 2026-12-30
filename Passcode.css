@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Latar Belakang Kabur (Frosted Glass) Penuh Satu Skrin */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: 
+        radial-gradient(circle at 22% 28%, rgba(255, 255, 255, 0.78) 0%, transparent 42%),
+        radial-gradient(circle at 78% 25%, rgba(135, 206, 214, 0.55) 0%, transparent 48%),
+        radial-gradient(circle at 30% 78%, rgba(35, 95, 102, 0.48) 0%, transparent 52%),
+        radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.7) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(168, 208, 214, 0.6) 0%, transparent 65%),
+        linear-gradient(135deg, #b8d8dc 0%, #8eb8be 50%, #6d9ca3 100%);
+}
+
+.passcode-screen {
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Ikon Mangga Hijau Kebiruan */
+.lock-icon {
+    font-size: 4.5rem;
+    color: #165a63;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 6px 12px rgba(22, 90, 99, 0.22));
+}
+
+/* Tajuk Masukkan Kata Laluan */
+h2 {
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: #132428;
+    margin-bottom: 22px;
+}
+
+/* Kotak Input Putih Memanjang */
+.input-box {
+    width: 100%;
+    max-width: 390px;
+    margin-bottom: 24px;
+}
+
+input {
+    width: 100%;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(22, 90, 99, 0.14);
+    text-align: center;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: #132428;
+    outline: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+input::placeholder {
+    color: #132428;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+input:focus {
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(22, 90, 99, 0.24);
+}
+
+/* Butang MASUK */
+.btn-masuk {
+    background-color: #165a63;
+    color: #ffffff;
+    border: none;
+    padding: 12px 48px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(22, 90, 99, 0.28);
+    transition: background-color 0.25s ease, transform 0.2s ease;
+    margin-bottom: 18px;
+}
+
+.btn-masuk:hover {
+    background-color: #21737e;
+    transform: translateY(-2px);
+}
+
+/* Teks Rahsia di Bawah */
+.subtext {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #182c30;
+}
+
+/* Animasi Gegar Jika Salah */
+@keyframes gegar {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    75% { transform: translateX(8px); }
+}
+
+.gegar {
+    animation: gegar 0.35s ease;
+    border: 2px solid #c0392b;
+}
